@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Eswar Surya Danaboina. From the rack to the pipeline: data centre operations, network operations, DevOps, site reliability, cloud and automation. Dublin, Ireland.">
+<defs><clipPath id="c0"><polygon points="935,244 1075,300 935,356 795,300"/></clipPath><clipPath id="c1"><polygon points="935,180 1075,236 935,292 795,236"/></clipPath><clipPath id="c2"><polygon points="935,116 1075,172 935,228 795,172"/></clipPath><clipPath id="c3"><polygon points="935,52 1075,108 935,164 795,108"/></clipPath></defs>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.name{font-size:20px;font-weight:600;fill:#43524d}
+.h{font-size:58px;font-weight:800;fill:#0f1a17;letter-spacing:-1.5px}
+.acc{fill:#0e5e5a}
+.lead{font-size:22px;fill:#43524d}
+.role{font-size:22px;font-weight:700;fill:#0f1a17;opacity:0}
+.meta{font-size:16px;fill:#5c6a65}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.d2{animation-delay:.15s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes cyc{0%{opacity:0;transform:translateY(14px)}3.0%{opacity:1;transform:none}17.0%{opacity:1;transform:none}20.0%{opacity:0;transform:translateY(-14px)}100%{opacity:0}}.r0{animation:cyc 12.5s 0.00s infinite both}.r1{animation:cyc 12.5s 2.50s infinite both}.r2{animation:cyc 12.5s 5.00s infinite both}.r3{animation:cyc 12.5s 7.50s infinite both}.r4{animation:cyc 12.5s 10.00s infinite both}
+.slab{animation:drop .8s cubic-bezier(.2,.8,.2,1) both, bob 6s ease-in-out infinite}
+.s0{animation-delay:.2s,1.2s}.s1{animation-delay:.35s,1.6s}.s2{animation-delay:.5s,2s}.s3{animation-delay:.65s,2.4s}
+@keyframes drop{from{opacity:0;transform:translateY(-60px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:none}50%{transform:translateY(-5px)}}
+.pk{animation:climb 3.4s cubic-bezier(.6,0,.4,1) 1.2s infinite both}
+@keyframes climb{0%{transform:translateY(0);opacity:0}12%{opacity:1}85%{opacity:1}100%{transform:translateY(-192px);opacity:0}}
+.dot{animation:blink 3s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.15}50%{opacity:.9}}
+.bar{animation:grow 1s cubic-bezier(.2,.8,.2,1) .6s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.role{opacity:0}.r0{opacity:1}}
+</style>
+<rect width="1200" height="380" rx="24" fill="#f2f4f1"/>
+<rect x="0" y="372" width="1200" height="8" fill="none"/>
+<circle cx="600" cy="60" r="2.4" fill="#14807a" class="dot" style="animation-delay:0s"/><circle cx="1150" cy="350" r="2.4" fill="#c9811f" class="dot" style="animation-delay:1.2s"/><circle cx="1140" cy="70" r="2.4" fill="#3d6fa8" class="dot" style="animation-delay:0.6s"/><circle cx="1150" cy="300" r="2.4" fill="#b5523b" class="dot" style="animation-delay:1.8s"/><circle cx="760" cy="40" r="2.4" fill="#3d6fa8" class="dot" style="animation-delay:2.4s"/>
+<g transform="translate(64 0)">
+  <g transform="translate(0 78)"><rect class="bar" width="26" height="5" rx="2" fill="#c9811f"/><rect class="bar" x="30" width="26" height="5" rx="2" fill="#14807a"/><rect class="bar" x="60" width="26" height="5" rx="2" fill="#3d6fa8"/><rect class="bar" x="90" width="26" height="5" rx="2" fill="#b5523b"/></g>
+  <text class="name rise" x="0" y="118">Eswar Surya Danaboina · Dublin</text>
+  <text class="h rise d2" x="0" y="184">From the rack</text>
+  <text class="h rise d3" x="0" y="246">to the <tspan class="acc">pipeline.</tspan></text>
+  <g class="rise d4"><text class="lead" x="0" y="298">I work across</text><g transform="translate(146 298)"><text class="role r0" x="0" y="0">data centre operations</text><text class="role r1" x="0" y="0">network operations</text><text class="role r2" x="0" y="0">DevOps</text><text class="role r3" x="0" y="0">site reliability</text><text class="role r4" x="0" y="0">cloud &amp; automation</text></g></g>
+  <text class="meta rise d4" x="0" y="336">On site at an AWS data centre today · ~4 years DevOps before that · eligible to work in Ireland</text>
+</g>
+<g><g class="slab s0"><polygon points="935,244 1075,300 935,356 795,300" fill="#c9811f" fill-opacity="0.2" stroke="#c9811f" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#c0)"><polygon points="935,269.2 1012.0,300 935,330.8 858.0,300" fill="none" stroke="#c9811f" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="893.0" cy="300.0" r="3" fill="#c9811f" fill-opacity=".7"/><circle cx="921.0" cy="300.0" r="3" fill="#c9811f" fill-opacity=".7"/><circle cx="949.0" cy="300.0" r="3" fill="#c9811f" fill-opacity=".7"/><circle cx="977.0" cy="300.0" r="3" fill="#c9811f" fill-opacity=".7"/></g></g><g class="slab s1"><polygon points="935,180 1075,236 935,292 795,236" fill="#14807a" fill-opacity="0.2" stroke="#14807a" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#c1)"><polygon points="935,205.2 1012.0,236 935,266.8 858.0,236" fill="none" stroke="#14807a" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="893.0" cy="236.0" r="3" fill="#14807a" fill-opacity=".7"/><circle cx="921.0" cy="236.0" r="3" fill="#14807a" fill-opacity=".7"/><circle cx="949.0" cy="236.0" r="3" fill="#14807a" fill-opacity=".7"/><circle cx="977.0" cy="236.0" r="3" fill="#14807a" fill-opacity=".7"/></g></g><g class="slab s2"><polygon points="935,116 1075,172 935,228 795,172" fill="#3d6fa8" fill-opacity="0.2" stroke="#3d6fa8" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#c2)"><polygon points="935,141.2 1012.0,172 935,202.8 858.0,172" fill="none" stroke="#3d6fa8" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="893.0" cy="172.0" r="3" fill="#3d6fa8" fill-opacity=".7"/><circle cx="921.0" cy="172.0" r="3" fill="#3d6fa8" fill-opacity=".7"/><circle cx="949.0" cy="172.0" r="3" fill="#3d6fa8" fill-opacity=".7"/><circle cx="977.0" cy="172.0" r="3" fill="#3d6fa8" fill-opacity=".7"/></g></g><g class="slab s3"><polygon points="935,52 1075,108 935,164 795,108" fill="#b5523b" fill-opacity="0.2" stroke="#b5523b" stroke-width="2" stroke-linejoin="round"/><g clip-path="url(#c3)"><polygon points="935,77.19999999999999 1012.0,108 935,138.8 858.0,108" fill="none" stroke="#b5523b" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 6"/><circle cx="893.0" cy="108.0" r="3" fill="#b5523b" fill-opacity=".7"/><circle cx="921.0" cy="108.0" r="3" fill="#b5523b" fill-opacity=".7"/><circle cx="949.0" cy="108.0" r="3" fill="#b5523b" fill-opacity=".7"/><circle cx="977.0" cy="108.0" r="3" fill="#b5523b" fill-opacity=".7"/></g></g><circle class="pk" cx="935" cy="300" r="8" fill="#0f1a17"/></g>
+</svg>
